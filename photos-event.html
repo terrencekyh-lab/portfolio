@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -28,30 +28,81 @@
 <!-- ===================== PAGE HEADER ===================== -->
 <section class="page-hero page-hero--short" id="top">
   <!-- ✏️ Background photo for this set -->
-  <div class="page-hero__bg" style="background-image:url('https://picsum.photos/seed/evtcover/1920/1000')"></div>
+  <div class="page-hero__bg" style="background-image:url('images/photography/event/event-01.jpg')"></div>
   <div class="page-hero__shade"></div>
   <div class="page-hero__content">
     <a class="back-link" href="photography.html">← All photography</a>
     <h1><em>Events</em></h1>
-    <!-- ✏️ A line about this set -->
-    <p class="page-hero__intro">Launches, weddings, graduations and everything in between — the moments people will want to remember.</p>
   </div>
 </section>
 
 <section class="section section--tight">
   <!-- ✏️ Your photos. One <figure> per photo:
-       put the image path in src (e.g. images/event/01.jpg) and the text shown full-screen in data-caption.
-       Click any photo on the page to view it full-size. -->
-  <div class="masonry">
-      <figure class="shot reveal" data-caption="Event · photo 1"><img src="https://picsum.photos/seed/evt1/800/1100" alt="" loading="lazy" /></figure>
-      <figure class="shot reveal" data-caption="Event · photo 2"><img src="https://picsum.photos/seed/evt2/800/550" alt="" loading="lazy" /></figure>
-      <figure class="shot reveal" data-caption="Event · photo 3"><img src="https://picsum.photos/seed/evt3/800/1000" alt="" loading="lazy" /></figure>
-      <figure class="shot reveal" data-caption="Event · photo 4"><img src="https://picsum.photos/seed/evt4/800/600" alt="" loading="lazy" /></figure>
-      <figure class="shot reveal" data-caption="Event · photo 5"><img src="https://picsum.photos/seed/evt5/800/1000" alt="" loading="lazy" /></figure>
-      <figure class="shot reveal" data-caption="Event · photo 6"><img src="https://picsum.photos/seed/evt6/800/560" alt="" loading="lazy" /></figure>
-      <figure class="shot reveal" data-caption="Event · photo 7"><img src="https://picsum.photos/seed/evt7/800/1050" alt="" loading="lazy" /></figure>
-      <figure class="shot reveal" data-caption="Event · photo 8"><img src="https://picsum.photos/seed/evt8/800/620" alt="" loading="lazy" /></figure>
-      <figure class="shot reveal" data-caption="Event · photo 9"><img src="https://picsum.photos/seed/evt9/800/950" alt="" loading="lazy" /></figure>
+       img src   = the smaller copy shown in the grid (images/photography/event/small/…)
+       data-full = the sharp copy opened full-screen (images/photography/event/…)
+       data-caption = the text shown on hover and full-screen (the event name).
+       Each event is its own <div class="photo-group"> with a heading; copy a whole group to add a new event. -->
+  <div class="photo-group">
+      <h2 class="photo-group__title reveal">Poly Forum&#39;26 <span>14 photos</span></h2>
+      <div class="masonry">
+        <figure class="shot reveal" data-caption="Poly Forum&#39;26" data-full="images/photography/event/event-01.jpg"><img src="images/photography/event/small/event-01.jpg" alt="Poly Forum&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Poly Forum&#39;26" data-full="images/photography/event/event-02.jpg"><img src="images/photography/event/small/event-02.jpg" alt="Poly Forum&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Poly Forum&#39;26" data-full="images/photography/event/event-03.jpg"><img src="images/photography/event/small/event-03.jpg" alt="Poly Forum&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Poly Forum&#39;26" data-full="images/photography/event/event-04.jpg"><img src="images/photography/event/small/event-04.jpg" alt="Poly Forum&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Poly Forum&#39;26" data-full="images/photography/event/event-05.jpg"><img src="images/photography/event/small/event-05.jpg" alt="Poly Forum&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Poly Forum&#39;26" data-full="images/photography/event/event-06.jpg"><img src="images/photography/event/small/event-06.jpg" alt="Poly Forum&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Poly Forum&#39;26" data-full="images/photography/event/event-07.jpg"><img src="images/photography/event/small/event-07.jpg" alt="Poly Forum&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Poly Forum&#39;26" data-full="images/photography/event/event-08.jpg"><img src="images/photography/event/small/event-08.jpg" alt="Poly Forum&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Poly Forum&#39;26" data-full="images/photography/event/event-09.jpg"><img src="images/photography/event/small/event-09.jpg" alt="Poly Forum&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Poly Forum&#39;26" data-full="images/photography/event/event-10.jpg"><img src="images/photography/event/small/event-10.jpg" alt="Poly Forum&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Poly Forum&#39;26" data-full="images/photography/event/event-11.jpg"><img src="images/photography/event/small/event-11.jpg" alt="Poly Forum&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Poly Forum&#39;26" data-full="images/photography/event/event-12.jpg"><img src="images/photography/event/small/event-12.jpg" alt="Poly Forum&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Poly Forum&#39;26" data-full="images/photography/event/event-13.jpg"><img src="images/photography/event/small/event-13.jpg" alt="Poly Forum&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Poly Forum&#39;26" data-full="images/photography/event/event-14.jpg"><img src="images/photography/event/small/event-14.jpg" alt="Poly Forum&#39;26" width="1200" height="800" loading="lazy" /></figure>
+      </div>
+    </div>
+
+    <div class="photo-group">
+      <h2 class="photo-group__title reveal">Scarefest&#39;26 <span>7 photos</span></h2>
+      <div class="masonry">
+        <figure class="shot reveal" data-caption="Scarefest&#39;26" data-full="images/photography/event/event-15.jpg"><img src="images/photography/event/small/event-15.jpg" alt="Scarefest&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Scarefest&#39;26" data-full="images/photography/event/event-16.jpg"><img src="images/photography/event/small/event-16.jpg" alt="Scarefest&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Scarefest&#39;26" data-full="images/photography/event/event-17.jpg"><img src="images/photography/event/small/event-17.jpg" alt="Scarefest&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Scarefest&#39;26" data-full="images/photography/event/event-18.jpg"><img src="images/photography/event/small/event-18.jpg" alt="Scarefest&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Scarefest&#39;26" data-full="images/photography/event/event-19.jpg"><img src="images/photography/event/small/event-19.jpg" alt="Scarefest&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Scarefest&#39;26" data-full="images/photography/event/event-20.jpg"><img src="images/photography/event/small/event-20.jpg" alt="Scarefest&#39;26" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Scarefest&#39;26" data-full="images/photography/event/event-21.jpg"><img src="images/photography/event/small/event-21.jpg" alt="Scarefest&#39;26" width="1200" height="800" loading="lazy" /></figure>
+      </div>
+    </div>
+
+    <div class="photo-group">
+      <h2 class="photo-group__title reveal">SPSB Musical Escapades <span>10 photos</span></h2>
+      <div class="masonry">
+        <figure class="shot reveal" data-caption="SPSB Musical Escapades" data-full="images/photography/event/event-22.jpg"><img src="images/photography/event/small/event-22.jpg" alt="SPSB Musical Escapades" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="SPSB Musical Escapades" data-full="images/photography/event/event-23.jpg"><img src="images/photography/event/small/event-23.jpg" alt="SPSB Musical Escapades" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="SPSB Musical Escapades" data-full="images/photography/event/event-24.jpg"><img src="images/photography/event/small/event-24.jpg" alt="SPSB Musical Escapades" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="SPSB Musical Escapades" data-full="images/photography/event/event-25.jpg"><img src="images/photography/event/small/event-25.jpg" alt="SPSB Musical Escapades" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="SPSB Musical Escapades" data-full="images/photography/event/event-26.jpg"><img src="images/photography/event/small/event-26.jpg" alt="SPSB Musical Escapades" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="SPSB Musical Escapades" data-full="images/photography/event/event-27.jpg"><img src="images/photography/event/small/event-27.jpg" alt="SPSB Musical Escapades" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="SPSB Musical Escapades" data-full="images/photography/event/event-28.jpg"><img src="images/photography/event/small/event-28.jpg" alt="SPSB Musical Escapades" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="SPSB Musical Escapades" data-full="images/photography/event/event-29.jpg"><img src="images/photography/event/small/event-29.jpg" alt="SPSB Musical Escapades" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="SPSB Musical Escapades" data-full="images/photography/event/event-30.jpg"><img src="images/photography/event/small/event-30.jpg" alt="SPSB Musical Escapades" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="SPSB Musical Escapades" data-full="images/photography/event/event-31.jpg"><img src="images/photography/event/small/event-31.jpg" alt="SPSB Musical Escapades" width="1200" height="800" loading="lazy" /></figure>
+      </div>
+    </div>
+
+    <div class="photo-group">
+      <h2 class="photo-group__title reveal">WGS 25th Anniversary <span>8 photos</span></h2>
+      <div class="masonry">
+        <figure class="shot reveal" data-caption="WGS 25th Anniversary" data-full="images/photography/event/event-32.jpg"><img src="images/photography/event/small/event-32.jpg" alt="WGS 25th Anniversary" width="1200" height="826" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="WGS 25th Anniversary" data-full="images/photography/event/event-33.jpg"><img src="images/photography/event/small/event-33.jpg" alt="WGS 25th Anniversary" width="1200" height="758" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="WGS 25th Anniversary" data-full="images/photography/event/event-34.jpg"><img src="images/photography/event/small/event-34.jpg" alt="WGS 25th Anniversary" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="WGS 25th Anniversary" data-full="images/photography/event/event-37.jpg"><img src="images/photography/event/small/event-37.jpg" alt="WGS 25th Anniversary" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="WGS 25th Anniversary" data-full="images/photography/event/event-35.jpg"><img src="images/photography/event/small/event-35.jpg" alt="WGS 25th Anniversary" width="1200" height="788" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="WGS 25th Anniversary" data-full="images/photography/event/event-38.jpg"><img src="images/photography/event/small/event-38.jpg" alt="WGS 25th Anniversary" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="WGS 25th Anniversary" data-full="images/photography/event/event-36.jpg"><img src="images/photography/event/small/event-36.jpg" alt="WGS 25th Anniversary" width="1200" height="848" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="WGS 25th Anniversary" data-full="images/photography/event/event-39.jpg"><img src="images/photography/event/small/event-39.jpg" alt="WGS 25th Anniversary" width="1200" height="800" loading="lazy" /></figure>
+      </div>
     </div>
 
   <nav class="more-sets reveal" aria-label="Other sets">
@@ -92,6 +143,6 @@
     <button class="lightbox__nav lightbox__nav--next" aria-label="Next photo">›</button>
   </div>
 
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>

@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -28,30 +28,85 @@
 <!-- ===================== PAGE HEADER ===================== -->
 <section class="page-hero page-hero--short" id="top">
   <!-- ✏️ Background photo for this set -->
-  <div class="page-hero__bg" style="background-image:url('https://picsum.photos/seed/bandcover/1920/1000')"></div>
+  <div class="page-hero__bg" style="background-image:url('images/photography/band/band-37.jpg')"></div>
   <div class="page-hero__shade"></div>
   <div class="page-hero__content">
     <a class="back-link" href="photography.html">← All photography</a>
     <h1><em>Bands</em></h1>
-    <!-- ✏️ A line about this set -->
-    <p class="page-hero__intro">Small stages, loud rooms, sweat and stage lights. Live music from the front row.</p>
   </div>
 </section>
 
 <section class="section section--tight">
   <!-- ✏️ Your photos. One <figure> per photo:
-       put the image path in src (e.g. images/band/01.jpg) and the text shown full-screen in data-caption.
-       Click any photo on the page to view it full-size. -->
-  <div class="masonry">
-      <figure class="shot reveal" data-caption="Band · photo 1"><img src="https://picsum.photos/seed/band1/800/1100" alt="" loading="lazy" /></figure>
-      <figure class="shot reveal" data-caption="Band · photo 2"><img src="https://picsum.photos/seed/band2/800/550" alt="" loading="lazy" /></figure>
-      <figure class="shot reveal" data-caption="Band · photo 3"><img src="https://picsum.photos/seed/band3/800/1000" alt="" loading="lazy" /></figure>
-      <figure class="shot reveal" data-caption="Band · photo 4"><img src="https://picsum.photos/seed/band4/800/600" alt="" loading="lazy" /></figure>
-      <figure class="shot reveal" data-caption="Band · photo 5"><img src="https://picsum.photos/seed/band5/800/1000" alt="" loading="lazy" /></figure>
-      <figure class="shot reveal" data-caption="Band · photo 6"><img src="https://picsum.photos/seed/band6/800/560" alt="" loading="lazy" /></figure>
-      <figure class="shot reveal" data-caption="Band · photo 7"><img src="https://picsum.photos/seed/band7/800/1050" alt="" loading="lazy" /></figure>
-      <figure class="shot reveal" data-caption="Band · photo 8"><img src="https://picsum.photos/seed/band8/800/620" alt="" loading="lazy" /></figure>
-      <figure class="shot reveal" data-caption="Band · photo 9"><img src="https://picsum.photos/seed/band9/800/950" alt="" loading="lazy" /></figure>
+       img src   = the smaller copy shown in the grid (images/photography/band/small/…)
+       data-full = the sharp copy opened full-screen (images/photography/band/…)
+       data-caption = the text shown on hover and full-screen (the event name).
+       Each event is its own <div class="photo-group"> with a heading; copy a whole group to add a new event. -->
+  <div class="photo-group">
+      <h2 class="photo-group__title reveal">Afterglow <span>4 photos</span></h2>
+      <div class="masonry">
+        <figure class="shot reveal" data-caption="Afterglow" data-full="images/photography/band/band-01.jpg"><img src="images/photography/band/small/band-01.jpg" alt="Afterglow" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Afterglow" data-full="images/photography/band/band-02.jpg"><img src="images/photography/band/small/band-02.jpg" alt="Afterglow" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Afterglow" data-full="images/photography/band/band-03.jpg"><img src="images/photography/band/small/band-03.jpg" alt="Afterglow" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Afterglow" data-full="images/photography/band/band-04.jpg"><img src="images/photography/band/small/band-04.jpg" alt="Afterglow" width="800" height="1200" loading="lazy" /></figure>
+      </div>
+    </div>
+
+    <div class="photo-group">
+      <h2 class="photo-group__title reveal">NP Amplify GRADSHOW <span>15 photos</span></h2>
+      <div class="masonry">
+        <figure class="shot reveal" data-caption="NP Amplify GRADSHOW" data-full="images/photography/band/band-17.jpg"><img src="images/photography/band/small/band-17.jpg" alt="NP Amplify GRADSHOW" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="NP Amplify GRADSHOW" data-full="images/photography/band/band-12.jpg"><img src="images/photography/band/small/band-12.jpg" alt="NP Amplify GRADSHOW" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="NP Amplify GRADSHOW" data-full="images/photography/band/band-07.jpg"><img src="images/photography/band/small/band-07.jpg" alt="NP Amplify GRADSHOW" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="NP Amplify GRADSHOW" data-full="images/photography/band/band-18.jpg"><img src="images/photography/band/small/band-18.jpg" alt="NP Amplify GRADSHOW" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="NP Amplify GRADSHOW" data-full="images/photography/band/band-13.jpg"><img src="images/photography/band/small/band-13.jpg" alt="NP Amplify GRADSHOW" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="NP Amplify GRADSHOW" data-full="images/photography/band/band-14.jpg"><img src="images/photography/band/small/band-14.jpg" alt="NP Amplify GRADSHOW" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="NP Amplify GRADSHOW" data-full="images/photography/band/band-16.jpg"><img src="images/photography/band/small/band-16.jpg" alt="NP Amplify GRADSHOW" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="NP Amplify GRADSHOW" data-full="images/photography/band/band-10.jpg"><img src="images/photography/band/small/band-10.jpg" alt="NP Amplify GRADSHOW" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="NP Amplify GRADSHOW" data-full="images/photography/band/band-05.jpg"><img src="images/photography/band/small/band-05.jpg" alt="NP Amplify GRADSHOW" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="NP Amplify GRADSHOW" data-full="images/photography/band/band-19.jpg"><img src="images/photography/band/small/band-19.jpg" alt="NP Amplify GRADSHOW" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="NP Amplify GRADSHOW" data-full="images/photography/band/band-06.jpg"><img src="images/photography/band/small/band-06.jpg" alt="NP Amplify GRADSHOW" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="NP Amplify GRADSHOW" data-full="images/photography/band/band-11.jpg"><img src="images/photography/band/small/band-11.jpg" alt="NP Amplify GRADSHOW" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="NP Amplify GRADSHOW" data-full="images/photography/band/band-09.jpg"><img src="images/photography/band/small/band-09.jpg" alt="NP Amplify GRADSHOW" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="NP Amplify GRADSHOW" data-full="images/photography/band/band-08.jpg"><img src="images/photography/band/small/band-08.jpg" alt="NP Amplify GRADSHOW" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="NP Amplify GRADSHOW" data-full="images/photography/band/band-15.jpg"><img src="images/photography/band/small/band-15.jpg" alt="NP Amplify GRADSHOW" width="800" height="1200" loading="lazy" /></figure>
+      </div>
+    </div>
+
+    <div class="photo-group">
+      <h2 class="photo-group__title reveal">Office hours @Gastrobeats <span>19 photos</span></h2>
+      <div class="masonry">
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-20.jpg"><img src="images/photography/band/small/band-20.jpg" alt="Office hours @Gastrobeats" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-21.jpg"><img src="images/photography/band/small/band-21.jpg" alt="Office hours @Gastrobeats" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-22.jpg"><img src="images/photography/band/small/band-22.jpg" alt="Office hours @Gastrobeats" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-23.jpg"><img src="images/photography/band/small/band-23.jpg" alt="Office hours @Gastrobeats" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-24.jpg"><img src="images/photography/band/small/band-24.jpg" alt="Office hours @Gastrobeats" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-25.jpg"><img src="images/photography/band/small/band-25.jpg" alt="Office hours @Gastrobeats" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-26.jpg"><img src="images/photography/band/small/band-26.jpg" alt="Office hours @Gastrobeats" width="900" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-27.jpg"><img src="images/photography/band/small/band-27.jpg" alt="Office hours @Gastrobeats" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-28.jpg"><img src="images/photography/band/small/band-28.jpg" alt="Office hours @Gastrobeats" width="1200" height="970" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-29.jpg"><img src="images/photography/band/small/band-29.jpg" alt="Office hours @Gastrobeats" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-30.jpg"><img src="images/photography/band/small/band-30.jpg" alt="Office hours @Gastrobeats" width="960" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-31.jpg"><img src="images/photography/band/small/band-31.jpg" alt="Office hours @Gastrobeats" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-32.jpg"><img src="images/photography/band/small/band-32.jpg" alt="Office hours @Gastrobeats" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-33.jpg"><img src="images/photography/band/small/band-33.jpg" alt="Office hours @Gastrobeats" width="960" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-34.jpg"><img src="images/photography/band/small/band-34.jpg" alt="Office hours @Gastrobeats" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-35.jpg"><img src="images/photography/band/small/band-35.jpg" alt="Office hours @Gastrobeats" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-36.jpg"><img src="images/photography/band/small/band-36.jpg" alt="Office hours @Gastrobeats" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-37.jpg"><img src="images/photography/band/small/band-37.jpg" alt="Office hours @Gastrobeats" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="Office hours @Gastrobeats" data-full="images/photography/band/band-38.jpg"><img src="images/photography/band/small/band-38.jpg" alt="Office hours @Gastrobeats" width="800" height="1200" loading="lazy" /></figure>
+      </div>
+    </div>
+
+    <div class="photo-group">
+      <h2 class="photo-group__title reveal">TOUGHLUCK! <span>5 photos</span></h2>
+      <div class="masonry">
+        <figure class="shot reveal" data-caption="TOUGHLUCK!" data-full="images/photography/band/band-39.jpg"><img src="images/photography/band/small/band-39.jpg" alt="TOUGHLUCK!" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="TOUGHLUCK!" data-full="images/photography/band/band-40.jpg"><img src="images/photography/band/small/band-40.jpg" alt="TOUGHLUCK!" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="TOUGHLUCK!" data-full="images/photography/band/band-43.jpg"><img src="images/photography/band/small/band-43.jpg" alt="TOUGHLUCK!" width="800" height="1200" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="TOUGHLUCK!" data-full="images/photography/band/band-41.jpg"><img src="images/photography/band/small/band-41.jpg" alt="TOUGHLUCK!" width="1200" height="800" loading="lazy" /></figure>
+        <figure class="shot reveal" data-caption="TOUGHLUCK!" data-full="images/photography/band/band-42.jpg"><img src="images/photography/band/small/band-42.jpg" alt="TOUGHLUCK!" width="1200" height="800" loading="lazy" /></figure>
+      </div>
     </div>
 
   <nav class="more-sets reveal" aria-label="Other sets">
@@ -92,6 +147,6 @@
     <button class="lightbox__nav lightbox__nav--next" aria-label="Next photo">›</button>
   </div>
 
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>

@@ -51,7 +51,7 @@ body {
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
 em { font-style: italic; color: var(--blue); }
 button { font: inherit; color: inherit; cursor: pointer; }
@@ -614,6 +614,14 @@ h1 em, h2 em {
 
 /* ---------- photos ---------- */
 .masonry { columns: 3 280px; column-gap: 18px; }
+/* script.js switches this on: photos read left to right, row by row */
+.masonry.is-grid {
+  columns: auto; display: grid; column-gap: 18px;
+  grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 4px; align-items: start;
+}
+.masonry.is-grid .shot--wide { grid-column: span 2; }
+@media (max-width: 900px) { .masonry.is-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .masonry.is-grid { grid-template-columns: 1fr; } .masonry.is-grid .shot--wide { grid-column: auto; } }
 .shot {
   margin: 0 0 18px; break-inside: avoid;
   overflow: hidden; border-radius: var(--r1); cursor: zoom-in;
@@ -633,10 +641,27 @@ h1 em, h2 em {
   opacity: 0; transform: translateY(6px); transition: opacity .35s, transform .35s;
 }
 .shot:hover::after { opacity: 1; transform: none; }
+.shot[data-caption=""]::after { display: none; }
+
+/* one block per event folder on the set pages */
+.photo-group + .photo-group { margin-top: clamp(56px, 7vw, 96px); }
+.photo-group__title {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px;
+  font-size: clamp(30px, 3.8vw, 46px); line-height: 1.1; letter-spacing: -.02em;
+  margin: 0 0 22px; padding-bottom: 14px; border-bottom: 1px dashed var(--line);
+}
+.photo-group__title span {
+  font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--gold);
+}
+.photo-group:nth-child(3n+2) .photo-group__title span { color: var(--blue); }
+.photo-group:nth-child(3n) .photo-group__title span { color: var(--coral); }
 
 /* ---------- photography: gear + sets ---------- */
 .photo__title { font-size: clamp(36px, 5.2vw, 64px); }
 .albums-section { padding-top: 0; }
+.albums-section .section__head { margin-bottom: clamp(22px, 2.6vw, 32px); }
+.albums-section .section__sub { margin-top: 6px; }
 
 .gear { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .gear__card {
@@ -696,7 +721,10 @@ h1 em, h2 em {
 
 /* set pages */
 .page-hero--short { min-height: 52vh; }
+/* set pages: no intro line, so the title fills the header */
+.page-hero--short h1 { font-size: clamp(80px, 16.15vw, 238px); line-height: .88; letter-spacing: -.045em; }
 .back-link {
+  position: relative; z-index: 1; /* stays clickable above the big title */
   display: inline-block; margin-bottom: 14px;
   font-family: var(--mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase;
   color: var(--ink); text-decoration: none;

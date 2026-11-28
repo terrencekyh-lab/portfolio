@@ -92,16 +92,20 @@ In Form B, keep the `url('…')` and the single quotes. Swap only the path.
 
 ### Adding photos to a set (e.g. `photos-band.html`)
 
-Each photo is one line:
+Each photo is one line, and uses **two copies** of the same photo:
 
 ```html
-<figure class="shot reveal" data-caption="The Neons at Studio 9, March 2026"><img src="images/band/01.jpg" alt="" loading="lazy" /></figure>
+<figure class="shot reveal" data-caption="Afterglow" data-full="images/photography/band/band-01.jpg"><img src="images/photography/band/small/band-01.jpg" alt="Afterglow" loading="lazy" /></figure>
 ```
 
-- `src` = the photo. `data-caption` = the text shown when someone opens it full-size.
+- `src` = a **small copy** (1200px on the long side) shown in the grid, so the page loads fast.
+- `data-full` = a **sharp copy** (3000px on the long side) shown when someone opens it full-screen.
+- `data-caption` = the text shown on hover and full-screen (the event name). Leave it `""` for no label.
 - **Add a photo:** copy a whole line and paste it below. **Remove one:** delete the whole line.
 - Any shape works (tall, wide, square); the grid fits them together.
-- Tip: make a folder per set (`images/band/`, `images/dance/` …) to stay organised.
+
+Your full-size originals stay in `Photography images/` on your Mac. That folder is **never uploaded** (it's listed in `.gitignore`): at 2.3 GB it's too big for GitHub Pages.
+The easiest way to add new photos: drop them into the right `Photography images/…` folder and ask Claude to make the web copies and update the page.
 
 ---
 

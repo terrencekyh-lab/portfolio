@@ -135,6 +135,27 @@ document.querySelectorAll('.player').forEach(player => {
   });
 });
 
+// ---------- photo grid: left to right, each photo as tall as its shape ----------
+const grids = document.querySelectorAll('.masonry');
+function layoutGrids() {
+  grids.forEach(grid => {
+    grid.classList.add('is-grid');
+    const gap = 18, row = 4;
+    grid.querySelectorAll('.shot').forEach(shot => {
+      const img = shot.querySelector('img');
+      const w = +img.getAttribute('width') || img.naturalWidth || 4;
+      const h = +img.getAttribute('height') || img.naturalHeight || 3;
+      const height = shot.clientWidth * h / w;
+      shot.style.gridRowEnd = `span ${Math.ceil((height + gap) / row)}`;
+    });
+  });
+}
+if (grids.length) {
+  layoutGrids();
+  addEventListener('resize', layoutGrids);
+  addEventListener('load', layoutGrids);
+}
+
 // ---------- photo lightbox ----------
 const lightbox = document.getElementById('lightbox');
 let showShot = () => {};
@@ -149,7 +170,7 @@ if (lightbox) {
     current = (list.indexOf(shots[current]) + step + list.length) % list.length;
     current = shots.indexOf(list[current]);
     const s = shots[current], i = s.querySelector('img');
-    img.src = i.src;
+    img.src = s.dataset.full || i.src;
     img.alt = i.alt || s.dataset.caption || '';
     cap.textContent = s.dataset.caption || '';
   };
