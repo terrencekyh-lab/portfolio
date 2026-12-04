@@ -3,19 +3,19 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Films — Your Name</title>
-  <meta name="description" content="Short films, music videos and documentaries by Your Name." />
+  <title>Films — Terrence Koh</title>
+  <meta name="description" content="Short films, music videos and documentaries by Terrence Koh." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
 
   <!-- ===================== HEADER ===================== -->
   <header class="nav">
-    <a href="index.html" class="nav__logo">Your Name<span>.</span></a>
+    <a href="index.html" class="nav__logo">Terrence Koh<span>.</span></a>
     <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">Menu</button>
     <nav class="nav__links">
       <a href="films.html" aria-current="page">Films</a>
@@ -25,19 +25,14 @@
     </nav>
   </header>
 
-  <!-- ===================== SHOWREEL ===================== -->
+  <!-- ===================== HEADER ===================== -->
   <section class="reel" id="top">
-    <!-- ✏️ Paste your showreel's YouTube link in data-youtube (e.g. https://www.youtube.com/watch?v=XXXXXXXXXXX).
-         It plays right here, full width, when someone clicks it.
-         Leave the <img> src="" to use the YouTube thumbnail automatically. -->
-    <div class="player player--full" data-youtube="">
-      <img src="https://picsum.photos/seed/featuredfilm/1920/1080" alt="Still from Your Name’s showreel" />
-      <button class="player__play" aria-label="Play my showreel"><span class="play-big" aria-hidden="true"></span></button>
-      <div class="reel__caption" aria-hidden="true">
-        <p class="tag">Showreel · 2026</p>
-        <p class="reel__title">The <em>reel</em></p>
-        <!-- ✏️ Length + what's in your reel -->
-        <p class="reel__meta">2 min · Directing · Cinematography · Editing · Colour</p>
+    <!-- ✏️ Header photo (a still banner, not playable) -->
+    <div class="reel__banner player--full">
+      <img src="images/films-banner.jpg" alt="Behind the scenes on set" style="object-position: 50% 35%" />
+      <div class="reel__caption">
+        <p class="tag">2023 – Present</p>
+        <h1 class="reel__title">My <em>films</em></h1>
       </div>
     </div>
   </section>
@@ -48,24 +43,20 @@
       <p class="slate">Latest project</p>
     </div>
     <!-- ✏️ Paste your latest film's YouTube link in data-youtube. Leave <img> src="" for the YouTube thumbnail. -->
-    <div class="player player--framed reveal" data-youtube="">
-      <img src="https://picsum.photos/seed/papermoons/1600/900" alt="Still from Paper Moons" loading="lazy" />
-      <button class="player__play" aria-label="Play Paper Moons"><span class="play-big" aria-hidden="true"></span></button>
+    <div class="player player--framed reveal" data-youtube="https://youtu.be/ow-2SPLKcdM">
+      <img src="" alt="Still from Scarefest'26 Outro" loading="lazy" />
+      <button class="player__play" aria-label="Play Scarefest'26 Outro"><span class="play-big" aria-hidden="true"></span></button>
     </div>
 
     <div class="latest__info">
       <div class="latest__main reveal">
-        <h1 class="latest__title">Paper <em>Moons</em></h1>
-        <p class="meta">2026 · Short film · 12 min · Drama</p>
-        <!-- ✏️ Description of your latest project -->
-        <p class="latest__desc">Two siblings spend their last summer before one of them moves away building a moon out of newspaper on the roof of their apartment block.</p>
-        <p class="note">“Shot over four weekends with a crew of five and a lot of borrowed lights.”</p>
+        <h2 class="latest__title">Scarefest'26 <em>Outro</em></h2>
+        <p class="meta">2026 · 2 min · Horror</p>
       </div>
       <dl class="facts-list reveal">
-        <div><dt>Role</dt><dd>Writer, Director, Editor</dd></div>
-        <div><dt>Starring</dt><dd>Actor Name, Actor Name</dd></div>
-        <div><dt>Shot on</dt><dd>Canon R7</dd></div>
-        <div><dt>Status</dt><dd>Submitting to festivals</dd></div>
+        <div><dt>Role</dt><dd>Editor, Colourist</dd></div>
+        <!-- ✏️ Description of your latest project -->
+        <div><dt>About</dt><dd>Two siblings spend their last summer before one of them moves away building a moon out of newspaper on the roof of their apartment block.</dd></div>
       </dl>
     </div>
   </section>
@@ -83,182 +74,193 @@
     <div class="film-list">
 
       <article class="film-row reveal">
-        <a class="film-row__thumb" href="#" target="_blank" rel="noopener" aria-label="Watch Static on YouTube">
-          <img src="https://picsum.photos/seed/staticfilm/1280/720" alt="" loading="lazy" />
+        <div class="film-row__thumb">
+          <img src="https://picsum.photos/seed/inthemaking/1280/720" alt="" loading="lazy" />
+        </div>
+        <div class="film-row__info">
+          <p class="tag">No. 11 · Documentary</p>
+          <h3>In the making</h3>
+          <p class="meta">2026 · In production</p>
+        </div>
+      </article>
+      
+      <article class="film-row reveal">
+        <a class="film-row__thumb" href="https://youtu.be/ow-2SPLKcdM" target="_blank" rel="noopener" aria-label="Watch Scarefest'26 Outro on YouTube">
+          <img src="" alt="" loading="lazy" />
           <span class="play-big" aria-hidden="true"></span>
         </a>
         <div class="film-row__info">
           <p class="tag">No. 10 · Short film</p>
-          <h3>Static</h3>
-          <p class="meta">2025 · 7 min · Drama</p>
+          <h3>Scarefest'26 Outro</h3>
+          <p class="meta">2026 · 2 min · Horror</p>
           <dl class="facts-list">
-            <div><dt>Role</dt><dd>Director, Editor</dd></div>
+            <div><dt>Role</dt><dd>Editor, Colourist</dd></div>
             <div><dt>Logline</dt><dd>A late-night radio host realises the only caller is himself, ten years older.</dd></div>
             <div><dt>Notes</dt><dd>Shot in one night in a borrowed community radio booth.</dd></div>
           </dl>
-          <a class="film-row__link" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          <a class="film-row__link" href="https://youtu.be/ow-2SPLKcdM" target="_blank" rel="noopener">Watch on YouTube ↗</a>
         </div>
       </article>
 
       <article class="film-row reveal">
-        <a class="film-row__thumb" href="#" target="_blank" rel="noopener" aria-label="Watch Neon Tides on YouTube">
-          <img src="https://picsum.photos/seed/neontides/1280/720" alt="" loading="lazy" />
+        <a class="film-row__thumb" href="https://youtu.be/w-1ocn7WOjk" target="_blank" rel="noopener" aria-label="Watch Scarefest'26 Intro on YouTube">
+          <img src="" alt="" loading="lazy" />
           <span class="play-big" aria-hidden="true"></span>
         </a>
         <div class="film-row__info">
-          <p class="tag">No. 09 · Music video</p>
-          <h3>Neon Tides</h3>
-          <p class="meta">2025 · 3 min · Music video</p>
+          <p class="tag">No. 09 · Short film</p>
+          <h3>Scarefest'26 Intro</h3>
+          <p class="meta">2026 · 2 min · Mystery</p>
           <dl class="facts-list">
-            <div><dt>Role</dt><dd>Director, Cinematographer</dd></div>
+            <div><dt>Role</dt><dd>Director</dd></div>
             <div><dt>Logline</dt><dd>A music video for a local band, shot entirely in a 24-hour laundromat.</dd></div>
             <div><dt>Notes</dt><dd>Lit almost entirely by the machines’ own lights.</dd></div>
           </dl>
-          <a class="film-row__link" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          <a class="film-row__link" href="https://youtu.be/w-1ocn7WOjk" target="_blank" rel="noopener">Watch on YouTube ↗</a>
         </div>
       </article>
 
       <article class="film-row reveal">
-        <a class="film-row__thumb" href="#" target="_blank" rel="noopener" aria-label="Watch The Last Projectionist on YouTube">
-          <img src="https://picsum.photos/seed/projectionist/1280/720" alt="" loading="lazy" />
+        <a class="film-row__thumb" href="https://youtu.be/nVTrW_9zIkc" target="_blank" rel="noopener" aria-label="Watch Scarefest'26: THE DUEL on YouTube">
+          <img src="" alt="" loading="lazy" />
           <span class="play-big" aria-hidden="true"></span>
         </a>
         <div class="film-row__info">
-          <p class="tag">No. 08 · Documentary</p>
-          <h3>The Last Projectionist</h3>
-          <p class="meta">2024 · 15 min · Documentary</p>
+          <p class="tag">No. 08 · Teaser</p>
+          <h3>Scarefest'26: THE DUEL</h3>
+          <p class="meta">2026 · 3 min · Thriller</p>
           <dl class="facts-list">
-            <div><dt>Role</dt><dd>Director, Camera</dd></div>
+            <div><dt>Role</dt><dd>Cinematographer</dd></div>
             <div><dt>Logline</dt><dd>A portrait of the man who has run my town’s single-screen cinema for 41 years.</dd></div>
             <div><dt>Notes</dt><dd>Screened at the cinema itself on its closing night.</dd></div>
           </dl>
-          <a class="film-row__link" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          <a class="film-row__link" href="https://youtu.be/nVTrW_9zIkc" target="_blank" rel="noopener">Watch on YouTube ↗</a>
         </div>
       </article>
 
       <article class="film-row reveal">
-        <a class="film-row__thumb" href="#" target="_blank" rel="noopener" aria-label="Watch Small Hours on YouTube">
-          <img src="https://picsum.photos/seed/smallhours/1280/720" alt="" loading="lazy" />
+        <a class="film-row__thumb" href="https://youtu.be/_UwQRagovxw" target="_blank" rel="noopener" aria-label="Watch SAME.SAME. on YouTube">
+          <img src="" alt="" loading="lazy" />
           <span class="play-big" aria-hidden="true"></span>
         </a>
         <div class="film-row__info">
           <p class="tag">No. 07 · Short film</p>
-          <h3>Small Hours</h3>
-          <p class="meta">2025 · 9 min · Drama</p>
+          <h3>SAME.SAME.</h3>
+          <p class="meta">2026 · 4 min · Family Drama</p>
           <dl class="facts-list">
-            <div><dt>Role</dt><dd>Writer, Director, Editor</dd></div>
+            <div><dt>Role</dt><dd>Director, Cinematographer, Editor, Colourist</dd></div>
             <div><dt>Logline</dt><dd>Two night-shift workers share one cigarette break, every night, for a year.</dd></div>
             <div><dt>Notes</dt><dd>Filmed across twelve nights in four seasons.</dd></div>
           </dl>
-          <a class="film-row__link" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          <a class="film-row__link" href="https://youtu.be/_UwQRagovxw" target="_blank" rel="noopener">Watch on YouTube ↗</a>
         </div>
       </article>
 
       <article class="film-row reveal">
-        <a class="film-row__thumb" href="#" target="_blank" rel="noopener" aria-label="Watch Overpass on YouTube">
-          <img src="https://picsum.photos/seed/overpass/1280/720" alt="" loading="lazy" />
+        <a class="film-row__thumb" href="https://youtu.be/1nPE93foAKk" target="_blank" rel="noopener" aria-label="Watch Then When? 几时呢 on YouTube">
+          <img src="" alt="" loading="lazy" />
           <span class="play-big" aria-hidden="true"></span>
         </a>
         <div class="film-row__info">
-          <p class="tag">No. 06 · Music video</p>
-          <h3>Overpass</h3>
-          <p class="meta">2025 · 4 min · Music video</p>
+          <p class="tag">No. 06 · Short film</p>
+          <h3>Then When? 几时呢</h3>
+          <p class="meta">2026 · 8 min · Melodrama</p>
           <dl class="facts-list">
-            <div><dt>Role</dt><dd>Director, Colourist</dd></div>
+            <div><dt>Role</dt><dd>Sound, Set design, Best boy</dd></div>
             <div><dt>Logline</dt><dd>A slow-motion bike ride across the city at blue hour.</dd></div>
             <div><dt>Notes</dt><dd>My first full grade in DaVinci Resolve.</dd></div>
           </dl>
-          <a class="film-row__link" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          <a class="film-row__link" href="https://youtu.be/1nPE93foAKk" target="_blank" rel="noopener">Watch on YouTube ↗</a>
         </div>
       </article>
 
       <article class="film-row reveal">
-        <a class="film-row__thumb" href="#" target="_blank" rel="noopener" aria-label="Watch Tidewater on YouTube">
-          <img src="https://picsum.photos/seed/tidewater/1280/720" alt="" loading="lazy" />
+        <a class="film-row__thumb" href="https://youtu.be/7Vq0F4f0rzw" target="_blank" rel="noopener" aria-label="Watch BLACKMAIL on YouTube">
+          <img src="" alt="" loading="lazy" />
           <span class="play-big" aria-hidden="true"></span>
         </a>
         <div class="film-row__info">
-          <p class="tag">No. 05 · Documentary</p>
-          <h3>Tidewater</h3>
-          <p class="meta">2024 · 11 min · Documentary</p>
+          <p class="tag">No. 05 · Short film</p>
+          <h3>BLACKMAIL</h3>
+          <p class="meta">2026 · 4 min · Crime, Thriller</p>
           <dl class="facts-list">
-            <div><dt>Role</dt><dd>Director, Camera, Sound</dd></div>
+            <div><dt>Role</dt><dd>Director</dd></div>
             <div><dt>Logline</dt><dd>Three generations of one fishing family, and the harbour that’s changing around them.</dd></div>
             <div><dt>Notes</dt><dd>Shot mostly before sunrise.</dd></div>
           </dl>
-          <a class="film-row__link" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          <a class="film-row__link" href="https://youtu.be/7Vq0F4f0rzw" target="_blank" rel="noopener">Watch on YouTube ↗</a>
         </div>
       </article>
 
       <article class="film-row reveal">
-        <a class="film-row__thumb" href="#" target="_blank" rel="noopener" aria-label="Watch Lot 9 on YouTube">
-          <img src="https://picsum.photos/seed/lotnine/1280/720" alt="" loading="lazy" />
+        <a class="film-row__thumb" href="https://youtu.be/9d2iT35aozk" target="_blank" rel="noopener" aria-label="Watch Anya Vapa on YouTube">
+          <img src="" alt="" loading="lazy" />
           <span class="play-big" aria-hidden="true"></span>
         </a>
         <div class="film-row__info">
           <p class="tag">No. 04 · Short film</p>
-          <h3>Lot 9</h3>
-          <p class="meta">2024 · 6 min · Thriller</p>
+          <h3>Anya Vapa</h3>
+          <p class="meta">2026 · 6 min · Horror</p>
           <dl class="facts-list">
-            <div><dt>Role</dt><dd>Cinematographer</dd></div>
+            <div><dt>Role</dt><dd>Director</dd></div>
             <div><dt>Logline</dt><dd>A parking attendant finds a car that has been parked in the same spot since 1998.</dd></div>
             <div><dt>Notes</dt><dd>Made for a friend’s film school project.</dd></div>
           </dl>
-          <a class="film-row__link" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          <a class="film-row__link" href="https://youtu.be/9d2iT35aozk" target="_blank" rel="noopener">Watch on YouTube ↗</a>
         </div>
       </article>
 
       <article class="film-row reveal">
-        <a class="film-row__thumb" href="#" target="_blank" rel="noopener" aria-label="Watch Sunday Pancakes on YouTube">
-          <img src="https://picsum.photos/seed/sundaypancakes/1280/720" alt="" loading="lazy" />
+        <a class="film-row__thumb" href="https://youtu.be/D-7ipdzRcTc" target="_blank" rel="noopener" aria-label="Watch OH SHOOT! on YouTube">
+          <img src="" alt="" loading="lazy" />
           <span class="play-big" aria-hidden="true"></span>
         </a>
         <div class="film-row__info">
           <p class="tag">No. 03 · Short film</p>
-          <h3>Sunday Pancakes</h3>
-          <p class="meta">2024 · 4 min · Comedy</p>
+          <h3>OH SHOOT!</h3>
+          <p class="meta">2025 · 4 min · Comedy</p>
           <dl class="facts-list">
-            <div><dt>Role</dt><dd>Writer, Director</dd></div>
+            <div><dt>Role</dt><dd>Cinematographer</dd></div>
             <div><dt>Logline</dt><dd>A breakfast, an argument, and a lot of syrup.</dd></div>
             <div><dt>Notes</dt><dd>My first “real” short.</dd></div>
           </dl>
-          <a class="film-row__link" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          <a class="film-row__link" href="https://youtu.be/D-7ipdzRcTc" target="_blank" rel="noopener">Watch on YouTube ↗</a>
         </div>
       </article>
 
       <article class="film-row reveal">
-        <a class="film-row__thumb" href="#" target="_blank" rel="noopener" aria-label="Watch Second Take on YouTube">
-          <img src="https://picsum.photos/seed/secondtake/1280/720" alt="" loading="lazy" />
+        <a class="film-row__thumb" href="https://youtu.be/SNeuRxS7-Uc" target="_blank" rel="noopener" aria-label="Watch False Frames on YouTube">
+          <img src="" alt="" loading="lazy" />
           <span class="play-big" aria-hidden="true"></span>
         </a>
         <div class="film-row__info">
           <p class="tag">No. 02 · Short film</p>
-          <h3>Second Take</h3>
-          <p class="meta">2023 · 5 min · Comedy</p>
+          <h3>False Frames</h3>
+          <p class="meta">2024 · 4 min · Drama</p>
           <dl class="facts-list">
-            <div><dt>Role</dt><dd>Writer, Director, Actor</dd></div>
+            <div><dt>Role</dt><dd>Director, Scriptwriter, Cinematographer, Editor</dd></div>
             <div><dt>Logline</dt><dd>An actor gets to redo one moment of his life — and still forgets his lines.</dd></div>
             <div><dt>Notes</dt><dd>Shot in a single afternoon with friends.</dd></div>
           </dl>
-          <a class="film-row__link" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          <a class="film-row__link" href="https://youtu.be/SNeuRxS7-Uc" target="_blank" rel="noopener">Watch on YouTube ↗</a>
         </div>
       </article>
 
       <article class="film-row reveal">
-        <a class="film-row__thumb" href="#" target="_blank" rel="noopener" aria-label="Watch Grandma’s Kitchen on YouTube">
-          <img src="https://picsum.photos/seed/grandmakitchen/1280/720" alt="" loading="lazy" />
+        <a class="film-row__thumb" href="https://youtu.be/3udSAgviINI" target="_blank" rel="noopener" aria-label="Watch Do you feel it? on YouTube">
+          <img src="" alt="" loading="lazy" />
           <span class="play-big" aria-hidden="true"></span>
         </a>
         <div class="film-row__info">
-          <p class="tag">No. 01 · Documentary</p>
-          <h3>Grandma’s Kitchen</h3>
-          <p class="meta">2023 · 8 min · Documentary</p>
+          <p class="tag">No. 01 · Short film</p>
+          <h3>Do you feel it?</h3>
+          <p class="meta">2024 · 7 min · Horror</p>
           <dl class="facts-list">
-            <div><dt>Role</dt><dd>Director, Editor</dd></div>
+            <div><dt>Role</dt><dd>Director, Scriptwriter, Cinematographer, Editor</dd></div>
             <div><dt>Logline</dt><dd>One recipe, one kitchen, and the stories that come with it.</dd></div>
             <div><dt>Notes</dt><dd>The film that made me want to make films.</dd></div>
           </dl>
-          <a class="film-row__link" href="#" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          <a class="film-row__link" href="https://youtu.be/3udSAgviINI" target="_blank" rel="noopener">Watch on YouTube ↗</a>
         </div>
       </article>
 
@@ -271,17 +273,17 @@
       <p class="slate">Like what you see?</p>
       <h2 class="contact__title">Let’s make <em>something</em>.</h2>
       <p class="section__sub">Open to collaborations, crew work, music videos, and anyone who wants to talk about movies for too long.</p>
-      <a class="contact__email" href="mailto:hello@yourname.com">hello@yourname.com</a>
+      <a class="contact__email" href="mailto:Terrencekyh@gmail.com">Terrencekyh@gmail.com</a>
       <ul class="socials">
         <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
         <li><a href="#" target="_blank" rel="noopener">YouTube</a></li>
       </ul>
     </section>
     <div class="credits">
-      <p class="credits__fine">© <span class="year"></span> Your Name · <a href="#top">Back to the top ↑</a></p>
+      <p class="credits__fine">© <span class="year"></span> Terrence Koh · <a href="#top">Back to the top ↑</a></p>
     </div>
   </footer>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>

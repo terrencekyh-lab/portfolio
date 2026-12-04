@@ -6,7 +6,7 @@ Your site is plain files: no app, no login. You change it by editing the `.html`
 
 1. Install **Visual Studio Code** (free): https://code.visualstudio.com. Don't use TextEdit: it can quietly break the files.
 2. In VS Code choose **File → Open Folder…** and pick `Documents/portfolio`. Every file shows in the sidebar.
-3. Make two new folders inside `portfolio`: **`images`** and **`videos`**. Your own files go in there.
+3. Make a new folder inside `portfolio` called **`images`**. Your own files go in there.
 
 ```
 portfolio/
@@ -22,8 +22,7 @@ portfolio/
 ├── achievements.html     Achievements
 ├── styles.css            colours, fonts, layout (no need to touch)
 ├── script.js             clicks and animations (no need to touch)
-├── images/               ← your photos
-└── videos/               ← the vlog header clip
+└── images/               ← your photos
 ```
 
 **To find what to change:** press **Cmd+F** and search for **✏️**. Every editable spot has a ✏️ note just above it.
@@ -129,14 +128,12 @@ Example:
 
 **Free thumbnails:** on the Films page, if you change a picture to `src=""` (empty quotes) and its YouTube link is filled in, the site uses that video's YouTube thumbnail automatically.
 
-### The Vlogs header clip (an actual video file)
+### The Vlogs header photos
 
-This one isn't YouTube. It's a short silent loop of quick clips:
+The Vlogs page header fades through a set of photos, one every 5 seconds.
 
-- Export it as an **MP4**, **10–20 seconds**, no sound needed, **under about 10 MB**.
-- Name it **`vlog-reel.mp4`** and put it in the **`videos`** folder. That's it.
-- Until the file exists, the header shows a still photo instead.
-
+- Each photo is one `<div class="page-hero__bg page-hero__slide" …>` line in `vlogs.html`. Copy a line to add a photo, delete one to remove it.
+- Put the web copies in `images/vlogs/` (about 2000px wide). Your originals in `Vlogs/` are never uploaded.
 ---
 
 ## 6. Links
@@ -187,7 +184,7 @@ The live site updates **1–2 minutes** later. Refresh with **Cmd+Shift+R** if y
 
 GitHub won't accept single files over **100 MB**, which is another reason to keep videos on YouTube.
 
-**If `styles.css` or `script.js` ever changes**, browsers may keep using their old copy for a while and the site looks half-old. To stop that, bump the number at the end of their links on every page (`styles.css?v=2` → `styles.css?v=3`, same for `script.js?v=2`) with **Cmd+Shift+H**. Editing only the `.html` pages doesn't need this.
+**If `styles.css` or `script.js` ever changes**, browsers may keep using their old copy for a while and the site looks half-old. To stop that, bump the number at the end of their links on every page (`styles.css?v=4` → `styles.css?v=5`, same for `script.js?v=4`) with **Cmd+Shift+H**. Editing only the `.html` pages doesn't need this.
 
 ---
 

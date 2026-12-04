@@ -122,6 +122,21 @@ document.querySelectorAll('.film-row__thumb, .player').forEach(el => {
   if (img && id && !img.getAttribute('src')) img.src = `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
 });
 
+// Film list: clicking the picture plays the video right there
+// (the "Watch on YouTube" link still opens YouTube)
+document.querySelectorAll("a.film-row__thumb").forEach(thumb => {
+  thumb.addEventListener("click", e => {
+    const id = youtubeId(thumb.getAttribute("href"));
+    if (!id) return;
+    e.preventDefault();
+    const label = thumb.getAttribute("aria-label") || "Video player";
+    const box = document.createElement("div");
+    box.className = "film-row__thumb";
+    box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="${label.replace(/"/g, "&quot;")}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
+    thumb.replaceWith(box);
+  });
+});
+
 // Showreel + latest project: play the video in place
 document.querySelectorAll('.player').forEach(player => {
   player.querySelector('.player__play').addEventListener('click', () => {
@@ -133,6 +148,18 @@ document.querySelectorAll('.player').forEach(player => {
         <p>Paste your YouTube link into <code>data-youtube</code> in films.html.</p></div>`);
     }
   });
+});
+
+// ---------- rotating header photos (vlogs) ----------
+document.querySelectorAll(".page-hero__slides").forEach(box => {
+  const slides = [...box.querySelectorAll(".page-hero__slide")];
+  if (slides.length < 2 || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let i = Math.max(0, slides.findIndex(s => s.classList.contains("is-active")));
+  setInterval(() => {
+    slides[i].classList.remove("is-active");
+    i = (i + 1) % slides.length;
+    slides[i].classList.add("is-active");
+  }, 5000);
 });
 
 // ---------- photo grid: left to right, each photo as tall as its shape ----------

@@ -215,6 +215,13 @@ h1 em, h2 em {
 }
 .page-hero__video { width: 108%; height: 108%; object-fit: cover; animation: none; }
 @keyframes slowzoom { from { transform: scale(1.1); } to { transform: scale(1); } }
+/* rotating header photos (vlogs): each fades in and slowly settles, then the next one takes over */
+.page-hero__slides { position: absolute; inset: 0; }
+.page-hero__slide {
+  animation: none; opacity: 0; transform: scale(1.08);
+  transition: opacity 1.6s ease, transform 7s ease-out;
+}
+.page-hero__slide.is-active { opacity: 1; transform: scale(1); }
 .hero__shade, .page-hero__shade {
   position: absolute; inset: 0;
   background:
@@ -488,11 +495,12 @@ h1 em, h2 em {
 }
 .player__empty strong { font-family: var(--serif); font-weight: 360; font-size: clamp(24px, 3vw, 36px); color: var(--ink); }
 
-/* showreel: full width at the top, with a cinematic caption */
+/* films header: full-width still photo with a cinematic caption */
+.reel__banner { position: relative; width: 100%; background: #0f1216; overflow: hidden; }
+.reel__banner img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .reel { padding-top: 68px; }
 .player--full { aspect-ratio: auto; height: min(56.25vw, calc(100vh - 68px)); height: min(56.25vw, calc(100svh - 68px)); min-height: 320px; }
 .player--full img { filter: brightness(.72) saturate(.9); }
-.player--full:hover img { filter: brightness(.85) saturate(.95); }
 .player--full::after {
   content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
   background:
@@ -522,8 +530,8 @@ h1 em, h2 em {
 
 .latest__info {
   margin-top: clamp(28px, 4vw, 48px);
-  display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
-  gap: clamp(28px, 5vw, 80px); align-items: start;
+  display: grid; grid-template-columns: 1fr;
+  gap: clamp(14px, 2vw, 22px); align-items: start;
 }
 .latest__title { font-size: clamp(48px, 7vw, 96px); line-height: .95; letter-spacing: -.03em; margin: 10px 0 14px; }
 .latest__desc {
@@ -547,7 +555,15 @@ h1 em, h2 em {
 .facts-list dd { margin: 0; font-size: 15px; line-height: 1.6; color: var(--ink); }
 .latest__info .facts-list {
   background: var(--bg-2); border: 1px solid var(--line); border-radius: var(--r1);
-  padding: 24px 26px; margin-top: 8px;
+  padding: 24px 26px; margin-top: 0;
+}
+.latest { padding-bottom: 0; }
+.latest + .section { padding-top: clamp(56px, 6vw, 86px); }
+/* wide screens: Role and About sit side by side inside the box */
+@media (min-width: 761px) {
+  .latest__info .facts-list { grid-template-columns: minmax(160px, 1fr) minmax(0, 3fr); gap: 32px; }
+  .latest__info .facts-list > div { padding: 0; border-top: 0; }
+  .latest__info .facts-list > div + div { border-left: 1px dashed var(--line); padding-left: 32px; }
 }
 
 /* other films: video on the left, details on the right */
@@ -566,6 +582,7 @@ h1 em, h2 em {
 }
 .film-row:nth-child(even) .film-row__thumb { border-radius: var(--r2); }
 .film-row__thumb img { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; transition: transform 1s ease; }
+.film-row__thumb iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
 .film-row__thumb:hover img { transform: scale(1.035); }
 .film-row__thumb:hover .play-big { transform: scale(1.1) rotate(-6deg); background: var(--blue); }
 .film-row__thumb:hover .play-big::after { border-left-color: var(--on-accent); }
@@ -901,7 +918,6 @@ h1 em, h2 em {
   .film-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .vlog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .featured { grid-template-columns: 1fr; }
-  .latest__info { grid-template-columns: 1fr; }
   .laurels { grid-template-columns: 1fr; max-width: 420px; margin-inline: auto; }
   .next__grid, .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .gear { grid-template-columns: 1fr; }
