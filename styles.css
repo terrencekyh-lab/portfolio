@@ -298,7 +298,7 @@ h1 em, h2 em {
 /* ---------- about ---------- */
 .about__grid {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  grid-template-columns: minmax(0, 6.25fr) minmax(0, 5.75fr);
   gap: clamp(32px, 6vw, 88px);
   align-items: start;
 }
@@ -928,7 +928,7 @@ h1 em, h2 em {
 @media (max-width: 800px) {
   .about__grid { grid-template-columns: 1fr; }
   .film-row { grid-template-columns: 1fr; }
-  .about__photo { position: static; max-width: 420px; }
+  .about__photo { position: static; max-width: 525px; }
   .skills__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .nav__toggle { display: block; }
   .nav__links {
