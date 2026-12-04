@@ -345,6 +345,8 @@ h1 em, h2 em {
   margin-top: 22px; padding-left: 8px;
 }
 .about__text p { margin: 0 0 20px; }
+/* desktop: lift the photos so the top card starts just above the text */
+@media (min-width: 801px) { .about__photo .deck { margin-top: -12.5%; } }
 .about__text .lead {
   font-family: var(--serif);
   font-variation-settings: "SOFT" 100, "WONK" 1;
@@ -928,7 +930,8 @@ h1 em, h2 em {
 @media (max-width: 800px) {
   .about__grid { grid-template-columns: 1fr; }
   .film-row { grid-template-columns: 1fr; }
-  .about__photo { position: static; max-width: 525px; }
+  .about__photo { position: static; max-width: 525px; margin-inline: auto; text-align: center; }
+  .about__photo figcaption, .deck__hint { padding-left: 0; }
   .skills__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .nav__toggle { display: block; }
   .nav__links {
