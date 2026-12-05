@@ -181,6 +181,18 @@ h1 em, h2 em {
   box-shadow: inset 0 0 0 3px var(--coral), inset 0 0 0 5px rgba(30,35,41,.55);
 }
 .nav__logo span { color: var(--gold); }
+/* page icons in place of the orange square (home page keeps the square) */
+.nav__logo[class*="nav__logo--"]::before {
+  width: 30px; height: 30px; margin-right: 10px;
+  background: transparent center / contain no-repeat; box-shadow: none;
+  border-radius: 0; transform: none;
+}
+/* films + photography icons are drawn in the site blue (the image is used as a stencil) */
+.nav__logo.nav__logo--films::before, .nav__logo.nav__logo--photography::before { background-color: var(--blue); -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
+.nav__logo.nav__logo--films::before { --icon: url("images/icons/films.png"); }
+.nav__logo.nav__logo--photography::before { --icon: url("images/icons/photography.png"); }
+.nav__logo.nav__logo--vlogs::before { background-image: url("images/icons/vlogs.png"); }
+.nav__logo.nav__logo--experience::before { background-image: url("images/icons/experience.png"); }
 .nav__links { display: flex; gap: 30px; }
 .nav__links a {
   position: relative;
@@ -499,7 +511,11 @@ h1 em, h2 em {
 
 /* films header: full-width still photo with a cinematic caption */
 .reel__banner { position: relative; width: 100%; background: #0f1216; overflow: hidden; }
-.reel__banner img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.reel__banner img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: slowzoom 26s ease-out forwards; }
+/* same entrance as the other page headers: photo eases in, text rises */
+.reel__caption > * { opacity: 0; animation: rise 1.1s ease forwards; }
+.reel__caption > :nth-child(1) { animation-delay: .1s; }
+.reel__caption > :nth-child(2) { animation-delay: .25s; }
 .reel { padding-top: 68px; }
 .player--full { aspect-ratio: auto; height: min(56.25vw, calc(100vh - 68px)); height: min(56.25vw, calc(100svh - 68px)); min-height: 320px; }
 .player--full img { filter: brightness(.72) saturate(.9); }
@@ -804,12 +820,12 @@ h1 em, h2 em {
 .laurel__year { font-family: var(--mono); font-size: 12px; color: var(--blue); }
 
 .timeline { list-style: none; margin: 0; padding: 0; position: relative; }
-.timeline::before {
-  content: ""; position: absolute; left: 0; top: 6px; bottom: 0; width: 6px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 6 100' preserveAspectRatio='none'%3E%3Cpath d='M3 0 C 1 25, 5 50, 2.5 75 S 3.5 95, 3 100' fill='none' stroke='%233a434f' stroke-width='2'/%3E%3C/svg%3E") no-repeat center / 100% 100%;
+.timeline li::after {
+  content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px;
+  background: linear-gradient(#3a434f, #3a434f) no-repeat center / 2px 100%;
 }
 .timeline li {
-  display: grid; grid-template-columns: 90px 1fr; gap: 24px;
+  display: grid; grid-template-columns: 132px 1fr; gap: 24px;
   padding: 0 0 38px 32px; position: relative;
 }
 .timeline li::before {
@@ -819,6 +835,15 @@ h1 em, h2 em {
   background: var(--bg); border: 2px solid var(--gold);
 }
 .timeline li:nth-child(even)::before { border-color: var(--coral); }
+.timeline li::before { z-index: 1; }
+/* the line starts just under its heading and runs to the end of the last entry text */
+.timeline li:first-child::after { top: -8px; }
+.timeline li:last-child::after { bottom: 38px; }
+/* the small slant at the top, leaning up into the heading */
+.timeline::before {
+  content: ""; position: absolute; left: 0; top: -22px; width: 12px; height: 15px;
+  background: url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 12 15%27%3E%3Cpath d=%27M3 15 L3 11 Q3 5 10 0%27 fill=%27none%27 stroke=%27%233a434f%27 stroke-width=%272%27/%3E%3C/svg%3E") no-repeat;
+}
 .timeline__year { font-family: var(--mono); font-size: 13px; color: var(--blue); padding-top: 4px; }
 .timeline h3 { font-size: 25px; line-height: 1.25; }
 .timeline p { margin: 4px 0 0; color: var(--muted); }
@@ -958,6 +983,6 @@ h1 em, h2 em {
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
-  .reveal, .hero__content > *, .page-hero__content > * { opacity: 1; transform: none; }
+  .reveal, .hero__content > *, .page-hero__content > *, .reel__caption > * { opacity: 1; transform: none; }
   .letterbox { height: 0; }
 }
