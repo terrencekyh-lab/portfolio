@@ -183,7 +183,8 @@ h1 em, h2 em {
 .nav__logo span { color: var(--gold); }
 /* page icons in place of the orange square (home page keeps the square) */
 .nav__logo[class*="nav__logo--"]::before {
-  width: 30px; height: 30px; margin-right: 10px;
+  /* same footprint as the home square (22px + 12px gap), so the name never shifts */
+  width: 28px; height: 28px; margin-left: -3px; margin-right: 9px;
   background: transparent center / contain no-repeat; box-shadow: none;
   border-radius: 0; transform: none;
 }
